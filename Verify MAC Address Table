@@ -3,6 +3,7 @@ Physical Address - MAC Address - 12 characters grouped by pairs and seperated by
 Address of the WiFi, Ethernet, or bluetooth you are using. Each of those has its own separate MAC address.
 Internet Address -   composed of numbers separated by dots - location of the device (eg. PC) you are using 
 arp - Address Resolution Protocol - a rule to be followed by devices
+-a - means all - it gives all the MAC Addresses of the devices that your computer has interacted with and saved the memory of
 To verify the MAC address table:
 Type in arp -a on the command prompt and hit Enter
 You will see the columns named Physical Address, Internet Address, and Type
