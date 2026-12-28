@@ -1,5 +1,8 @@
 Things to remember:
 DMARC - Domain-based Message Authentication, Reporting and Conformance
+This means that it identifies whether the email matches the domain authenticated and approved by SPF and DKIM
+SPF - Sender Policy Framework
+DKIM - DomainKeys Identified Mail
 Pass - showing that the sender is 90% legitimate but not 100% guaranteed that it was not spoofed
 Fail - the sender and the domain did not match
 Show Original - This is how you will see the DMARC of an email
