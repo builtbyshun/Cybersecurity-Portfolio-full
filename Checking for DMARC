@@ -4,4 +4,4 @@ Pass - showing that the sender is 90% legitimate but not 100% guaranteed that it
 Fail - the sender and the domain did not match
 Show Original - This is how you will see the DMARC of an email
 Hackers can still spoof the email to make it look legitimate so beware
-Pair it with spam filtering, attachment or link scanning, and security training
+Pair it with spam filtering, attachment (e.g. pdfs) or link scanning, and cybersecurity training
